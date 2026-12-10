@@ -9,8 +9,9 @@ AUTOMATED
 4. Find info about DNS (dig, whois, traceroute, nslookup, host)
 
 SEMI-AUTOMATED
-1. OSINT
+1. Search Dorking
 2. Comments in view-source
+3. OSINT
 
 IMAGE CHECKLIST (Steganography)
 1. View metadata using exiftool
