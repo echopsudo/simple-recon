@@ -11,3 +11,7 @@ AUTOMATED
 SEMI-AUTOMATED
 1. OSINT
 2. Comments in view-source
+
+IMAGE CHECKLIST (Steganography)
+1. View metadata using exiftool
+2. steghide
