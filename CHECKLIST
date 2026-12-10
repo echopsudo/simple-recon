@@ -6,7 +6,7 @@ AUTOMATED
 1. Scan all ports and their services (nmap -sV -p- WEBSITE/IP )
 2. Enumerate directories AND add extensions (gobuster dir -u WEBSITE/IP -w WORDLIST -x EXTENSIONS} ex. gobuster dir -u 10.48.187.19 -w dirbuster.txt -x php,php3,html,jss
 3. Enumerate Vhosts 
-4. Find info about DNS (dig, whois, traceroute)
+4. Find info about DNS (dig, whois, traceroute, nslookup, host)
 
 SEMI-AUTOMATED
 1. OSINT
